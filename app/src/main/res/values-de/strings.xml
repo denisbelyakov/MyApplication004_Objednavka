@@ -1,0 +1,14 @@
+<resources>
+    <string name="app_name">Orbea Fahrradbestellung</string>
+    <string name="title_question">Welches Fahrrad möchten Sie bestellen?</string>
+    <string name="bike_m10">OIZ M10</string>
+    <string name="bike_m20">OIZ M20</string>
+    <string name="bike_m30">OIZ M30</string>
+    <string name="cb_fork">Bessere Gabel</string>
+    <string name="cb_saddle">Besserer Sattel</string>
+    <string name="cb_bars">Carbon-Lenker</string>
+    <string name="btn_order">FAHRRAD BESTELLEN</string>
+    <string name="summary_title">Bestellübersicht:</string>
+    <string name="toast_select_bike">Bitte wählen Sie einen Fahrradtyp aus</string>
+    <string name="price_label">Gesamtpreis: %d CZK</string>
+</resources>

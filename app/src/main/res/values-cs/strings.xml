@@ -1,0 +1,14 @@
+<resources>
+    <string name="app_name">App_05_Kola_Orbea</string>
+    <string name="title_question">Jaké kolo si chceš objednat?</string>
+    <string name="bike_m10">OIZ M10</string>
+    <string name="bike_m20">OIZ M20</string>
+    <string name="bike_m30">OIZ M30</string>
+    <string name="cb_fork">lepší vidlice</string>
+    <string name="cb_saddle">lepší sedlo</string>
+    <string name="cb_bars">karbonová řídítka</string>
+    <string name="btn_order">OBJEDNAT KOLO</string>
+    <string name="summary_title">Souhrn objednávky:</string>
+    <string name="toast_select_bike">Vyberte prosím typ kola</string>
+    <string name="price_label">Celková cena: %d Kč</string>
+</resources>

@@ -1,0 +1,14 @@
+<resources>
+    <string name="app_name">Orbea Bike Order</string>
+    <string name="title_question">Which bike would you like to order?</string>
+    <string name="bike_m10">OIZ M10</string>
+    <string name="bike_m20">OIZ M20</string>
+    <string name="bike_m30">OIZ M30</string>
+    <string name="cb_fork">Better fork</string>
+    <string name="cb_saddle">Better saddle</string>
+    <string name="cb_bars">Carbon handlebars</string>
+    <string name="btn_order">ORDER BIKE</string>
+    <string name="summary_title">Order Summary:</string>
+    <string name="toast_select_bike">Please select a bike type</string>
+    <string name="price_label">Total Price: %d CZK</string>
+</resources>
